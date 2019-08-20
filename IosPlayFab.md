@@ -1,7 +1,7 @@
 Модуль для работы с **PlayFab** посредством **iOS**.
 
 ## Установка
-* Выполнить шаги для установки [**Creobit.Backend.PlayFab**](https://github.com/Creobit-Ltd/Creobit.Backend#creobitbackendplayfab);
+* Выполнить шаги для установки [**Creobit.Backend.PlayFab**](https://github.com/Creobit-Ltd/Creobit.Backend/wiki/PlayFab);
 * Добавить директиву препроцессора **CREOBIT_BACKEND_IOS**.
 
 ## Инициализация
