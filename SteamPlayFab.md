@@ -1,8 +1,8 @@
 Модуль для работы с **PlayFab** посредством **Steam**.
 
 ## Установка
-* Выполнить шаги для установки [**Creobit.Backend.PlayFab**](https://github.com/Creobit-Ltd/Creobit.Backend#creobitbackendplayfab);
-* Выполнить шаги для установки [**Creobit.Backend.Steam**](https://github.com/Creobit-Ltd/Creobit.Backend#creobitbackendsteam).
+* Выполнить шаги для установки [**Creobit.Backend.PlayFab**](https://github.com/Creobit-Ltd/Creobit.Backend/wiki/PlayFab);
+* Выполнить шаги для установки [**Creobit.Backend.Steam**](https://github.com/Creobit-Ltd/Creobit.Backend/wiki/Steam).
 
 ## Инициализация
 ```csharp
