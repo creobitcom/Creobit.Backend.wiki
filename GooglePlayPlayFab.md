@@ -1,8 +1,8 @@
 Модуль для работы с **PlayFab** посредством **GooglePlay**.
 
 ## Установка
-* Выполнить шаги для установки [**Creobit.Backend.GooglePlay**](https://github.com/Creobit-Ltd/Creobit.Backend#creobitbackendgoogleplay);
-* Выполнить шаги для установки [**Creobit.Backend.PlayFab**](https://github.com/Creobit-Ltd/Creobit.Backend#creobitbackendplayfab);
+* Выполнить шаги для установки [**Creobit.Backend.GooglePlay**](https://github.com/Creobit-Ltd/Creobit.Backend/wiki/GooglePlay);
+* Выполнить шаги для установки [**Creobit.Backend.PlayFab**](https://github.com/Creobit-Ltd/Creobit.Backend/wiki/PlayFab);
 * Выполнить шаги для установки [**UnityIAP**](https://docs.unity3d.com/Manual/UnityIAPSettingUp.html).
 
 ## Инициализация
