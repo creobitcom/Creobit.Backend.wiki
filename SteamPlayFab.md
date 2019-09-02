@@ -21,7 +21,7 @@ var playFabStore = new PlayFabStore(catalogVersion: null, storeId: null)
         ("AppKey", "PlayFabKey")
     }
 };
-var playFabUser = new PlayFabUser(playFabAuth: playFabAuth);
+var playFabUser = new PlayFabUser(playFabAuth);
 
 var steamAuth = new SteamAuth(appId: 0);
 var steamUser = new SteamUser();
