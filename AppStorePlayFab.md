@@ -25,8 +25,8 @@ var appStorePlayFabStore = new AppStorePlayFabStore(playFabStore)
 {
     ProductMap = new List<(string ProductId, ProductType ProductType)>
     {
-        ("GooglePlayBox", ProductType.Consumable),
-        ("GooglePlayKey", ProductType.Consumable)
+        ("AppBox", ProductType.Consumable),
+        ("AppKey", ProductType.Consumable)
     }
 };
 ```
