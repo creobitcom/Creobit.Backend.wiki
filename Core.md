@@ -38,7 +38,7 @@ void Logout(Action onComplete, Action onFailure);
 void Link(string linkKey, Action onComplete, Action onFailure);
 
 // Запросить ключ для линковки.
-void RequestLinkKey(int linkKeyLenght, Action<string> onComplete, Action onFailure);
+void RequestLinkKey(int linkKeyLenght, Action<(string LinkKey, DateTime LinkKeyExpirationTime)> onComplete, Action onFailure);
 ```
 
 ### IStore
